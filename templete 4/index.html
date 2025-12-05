@@ -1,0 +1,957 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Frontend Developer templete /design by diya</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loading-screen" id="loadingScreen">
+        <div class="loading-text">INITIALIZING...</div>
+    </div>
+
+    <!-- Matrix Rain Background -->
+    <canvas class="matrix-rain" id="matrixCanvas"></canvas>
+
+    <!-- Scroll Indicator -->
+    <div class="scroll-indicator" id="scrollIndicator"></div>
+
+    <!-- Floating Action Button -->
+    <div class="fab-button" onclick="scrollToTop()">
+        <i class="fas fa-rocket"></i>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">SIDRA BATOOL</div>
+            <ul class="nav-links">
+                <li><a href="#home"><i class="fas fa-home"></i> Home</a></li>
+                <li><a href="#about"><i class="fas fa-user"></i> About</a></li>
+                <li><a href="#skills"><i class="fas fa-code"></i> Skills</a></li>
+                <li><a href="#projects"><i class="fas fa-laptop-code"></i> Projects</a></li>
+                <li><a href="#services"><i class="fas fa-cogs"></i> Services</a></li>
+                <li><a href="#experience"><i class="fas fa-briefcase"></i> Experience</a></li>
+                <li><a href="#contact"><i class="fas fa-envelope"></i> Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-avatar">
+                <div class="avatar-ring"></div>
+                <div class="avatar-ring"></div>
+                <div class="avatar-inner">
+                    <i class="fas fa-terminal"></i>
+                </div>
+            </div>
+            <div class="subtitle">FULLSTACK DEVELOPER</div>
+            <h1>SIDRA BATOOL</h1>
+            <p class="tagline" id="heroTagline">I craft immersive digital experiences</p>
+            <div class="cta-buttons">
+                <a href="#projects" class="cta-primary">
+                    <i class="fas fa-rocket"></i> VIEW MY WORK
+                </a>
+                <a href="#contact" class="cta-secondary">
+                    <i class="fas fa-terminal"></i> HIRE ME
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <h2 class="section-title fade-in">ABOUT ME...</h2>
+        <div class="about-content">
+            <div class="profile-container slide-left">
+                <div class="profile-frame">
+                    <div class="profile-img">
+                        <i class="fas fa-user-astronaut"></i>
+                    </div>
+                </div>
+            </div>
+            <div class="slide-right">
+                <div class="about-text">
+                    <p>🚀 Welcome to my Portfolio ! I'm Sidra Batool, a passionate  Developer with 3+ years of experience in crafting cutting-edge web experiences that push the boundaries of what's possible.</p>
+                    
+                    <p>💻 I specialize in creating immersive, interactive websites using the latest technologies. My code isn't just functional—it's art. I believe in the perfect fusion of aesthetics and performance.</p>
+                    
+                    <p>⚡ When I'm not coding the future, you'll find me exploring emerging tech trends, contributing to open-source projects, or mentoring aspiring developers in the digital frontier.</p>
+                </div>
+                
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="50">0</span>
+                        <span class="stat-label">Projects</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="25">0</span>
+                        <span class="stat-label">Clients</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="3">0</span>
+                        <span class="stat-label">Years Exp</span>
+                    </div>
+                </div>
+                
+                <a href="#" class="cta-secondary">
+                    <i class="fas fa-download"></i> DOWNLOAD CV
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+        <h2 class="section-title fade-in"> MY SKILLS</h2>
+        <div class="skills-container fade-in">
+            <div class="skill-card">
+                <div class="skill-icon">
+                    <i class="fab fa-html5"></i>
+                </div>
+                <div class="skill-name">HTML5</div>
+                <div class="skill-level">
+                    <span>Master Level</span>
+                    <span class="skill-percentage">95%</span>
+                </div>
+                <div class="skill-bar">
+                    <div class="skill-progress" data-width="95"></div>
+                </div>
+            </div>
+            <div class="skill-card">
+                <div class="skill-icon">
+                    <i class="fab fa-css3-alt"></i>
+                </div>
+                <div class="skill-name">CSS3 & SCSS</div>
+                <div class="skill-level">
+                    <span>Expert Level</span>
+                    <span class="skill-percentage">92%</span>
+                </div>
+                <div class="skill-bar">
+                    <div class="skill-progress" data-width="92"></div>
+                </div>
+            </div>
+            <div class="skill-card">
+                <div class="skill-icon">
+                    <i class="fab fa-js-square"></i>
+                </div>
+                <div class="skill-name">JavaScript ES6+</div>
+                <div class="skill-level">
+                    <span>Advanced Level</span>
+                    <span class="skill-percentage">88%</span>
+                </div>
+                <div class="skill-bar">
+                    <div class="skill-progress" data-width="88"></div>
+                </div>
+            </div>
+            <div class="skill-card">
+                <div class="skill-icon">
+                    <i class="fab fa-react"></i>
+                </div>
+                <div class="skill-name">React.js</div>
+                <div class="skill-level">
+                    <span>Advanced Level</span>
+                    <span class="skill-percentage">85%</span>
+                </div>
+                <div class="skill-bar">
+                    <div class="skill-progress" data-width="85"></div>
+                </div>
+            </div>
+            <div class="skill-card">
+                <div class="skill-icon">
+                    <i class="fab fa-node-js"></i>
+                </div>
+                <div class="skill-name">Node.js</div>
+                <div class="skill-level">
+                    <span>Intermediate</span>
+                    <span class="skill-percentage">75%</span>
+                </div>
+                <div class="skill-bar">
+                    <div class="skill-progress" data-width="75"></div>
+                </div>
+            </div>
+            <div class="skill-card">
+                <div class="skill-icon">
+                    <i class="fab fa-git-alt"></i>
+                </div>
+                <div class="skill-name">MongoDB</div>
+                <div class="skill-level">
+                    <span>Expert Level</span>
+                    <span class="skill-percentage">90%</span>
+                </div>
+                <div class="skill-bar">
+                    <div class="skill-progress" data-width="90"></div>
+                    
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+        <h2 class="section-title fade-in">PROJECTS.PORTFOLIO</h2>
+        <div class="projects-grid fade-in">
+            <div class="project-card">
+                <div class="project-img">
+                    <i class="fas fa-shopping-bag"></i>
+                </div>
+                <div class="project-info">
+                    <h3 class="project-title">CYBER COMMERCE</h3>
+                    <p class="project-desc">Next-gen e-commerce platform with AI-powered recommendations, real-time inventory, and blockchain payment integration. Built for the future of online shopping.</p>
+                    <div class="project-tech">
+                        <span class="tech-tag">React</span>
+                        <span class="tech-tag">Node.js</span>
+                        <span class="tech-tag">MongoDB</span>
+                        <span class="tech-tag">WebGL</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="project-link">
+                            <i class="fas fa-external-link-alt"></i> LIVE DEMO
+                        </a>
+                        <a href="#" class="project-link">
+                            <i class="fab fa-github"></i> SOURCE
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-img">
+                    <i class="fas fa-chart-network"></i>
+                </div>
+                <div class="project-info">
+                    <h3 class="project-title">NEURAL DASHBOARD</h3>
+                    <p class="project-desc">AI-powered analytics dashboard with real-time data visualization, predictive analytics, and interactive 3D charts. The future of data representation.</p>
+                    <div class="project-tech">
+                        <span class="tech-tag">Vue.js</span>
+                        <span class="tech-tag">D3.js</span>
+                        <span class="tech-tag">Three.js</span>
+                        <span class="tech-tag">Python</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="project-link">
+                            <i class="fas fa-external-link-alt"></i> LIVE DEMO
+                        </a>
+                        <a href="#" class="project-link">
+                            <i class="fab fa-github"></i> SOURCE
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-img">
+                    <i class="fas fa-vr-cardboard"></i>
+                </div>
+                <div class="project-info">
+                    <h3 class="project-title">METAVERSE GALLERY</h3>
+                    <p class="project-desc">Immersive 3D art gallery experience with VR support, spatial audio, and interactive exhibitions. Art meets technology in virtual space.</p>
+                    <div class="project-tech">
+                        <span class="tech-tag">Three.js</span>
+                        <span class="tech-tag">WebXR</span>
+                        <span class="tech-tag">GSAP</span>
+                        <span class="tech-tag">WebGL</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="project-link">
+                            <i class="fas fa-external-link-alt"></i> LIVE DEMO
+                        </a>
+                        <a href="#" class="project-link">
+                            <i class="fab fa-github"></i> SOURCE
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-img">
+                    <i class="fas fa-rocket"></i>
+                </div>
+                <div class="project-info">
+                    <h3 class="project-title">SPACE RESTAURANT</h3>
+                    <p class="project-desc">Futuristic restaurant website with 3D menu exploration, AR table reservations, and holographic chef presentations. Dining in the digital age.</p>
+                    <div class="project-tech">
+                        <span class="tech-tag">React</span>
+                        <span class="tech-tag">Three.js</span>
+                        <span class="tech-tag">WebAR</span>
+                        <span class="tech-tag">GSAP</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="project-link">
+                            <i class="fas fa-external-link-alt"></i> LIVE DEMO
+                        </a>
+                        <a href="#" class="project-link">
+                            <i class="fab fa-github"></i> SOURCE
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-img">
+                    <i class="fas fa-brain"></i>
+                </div>
+                <div class="project-info">
+                    <h3 class="project-title">AI WEATHER NEXUS</h3>
+                    <p class="project-desc">Intelligent weather application with machine learning predictions, interactive climate maps, and personalized recommendations powered by AI.</p>
+                    <div class="project-tech">
+                        <span class="tech-tag">React</span>
+                        <span class="tech-tag">TensorFlow</span>
+                        <span class="tech-tag">Maps API</span>
+                        <span class="tech-tag">ML</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="project-link">
+                            <i class="fas fa-external-link-alt"></i> LIVE DEMO
+                        </a>
+                        <a href="#" class="project-link">
+                            <i class="fab fa-github"></i> SOURCE
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-img">
+                    <i class="fas fa-gamepad"></i>
+                </div>
+                <div class="project-info">
+                    <h3 class="project-title">QUANTUM TASK MANAGER</h3>
+                    <p class="project-desc">Revolutionary productivity app with quantum-inspired algorithms, holographic interfaces, and AI-powered task optimization. Productivity redefined.</p>
+                    <div class="project-tech">
+                        <span class="tech-tag">Vue.js</span>
+                        <span class="tech-tag">WebGL</span>
+                        <span class="tech-tag">PWA</span>
+                        <span class="tech-tag">AI</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="project-link">
+                            <i class="fas fa-external-link-alt"></i> LIVE DEMO
+                        </a>
+                        <a href="#" class="project-link">
+                            <i class="fab fa-github"></i> SOURCE
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section">
+        <h2 class="section-title fade-in">SERVICES.API</h2>
+        <div class="services-grid fade-in">
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-code"></i>
+                </div>
+                <h3>QUANTUM WEB DEVELOPMENT</h3>
+                <p>Next-generation websites built with cutting-edge technologies, optimized for performance and user engagement in the digital frontier.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-mobile-alt"></i>
+                </div>
+                <h3>RESPONSIVE MATRIX DESIGN</h3>
+                <p>Adaptive interfaces that seamlessly transform across all devices and dimensions, ensuring optimal user experience everywhere.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-brain"></i>
+                </div>
+                <h3>AI-POWERED UI/UX</h3>
+                <p>Intelligent user interfaces that learn and adapt, creating personalized experiences through advanced algorithms and user behavior analysis.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-rocket"></i>
+                </div>
+                <h3>PERFORMANCE OPTIMIZATION</h3>
+                <p>Turbo-charged websites with lightning-fast loading times, advanced caching strategies, and optimization that defies conventional limits.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-cube"></i>
+                </div>
+                <h3>3D WEB EXPERIENCES</h3>
+                <p>Immersive three-dimensional web applications using WebGL, Three.js, and cutting-edge graphics technologies for unforgettable experiences.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-shield-alt"></i>
+                </div>
+                <h3>CYBERSECURITY INTEGRATION</h3>
+                <p>Fortress-level security implementations with advanced encryption, secure authentication, and protection against digital threats.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Timeline -->
+    <section id="experience" class="section">
+        <h2 class="section-title fade-in">TIMELINE.LOG</h2>
+        <div class="timeline fade-in">
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">2024 - PRESENT</div>
+                    <h3 class="timeline-title">SENIOR FRONTEND ARCHITECT</h3>
+                    <p>Quantum Solutions Inc. - Leading next-gen development teams, implementing AI-driven interfaces and revolutionary web technologies that redefine user experiences.</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">2023 - 2024</div>
+                    <h3 class="timeline-title">FRONTEND DEVELOPER</h3>
+                    <p>CyberTech Agency - Developed immersive web experiences and progressive web applications for Fortune 500 clients using cutting-edge frameworks and technologies.</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">2022 - 2023</div>
+                    <h3 class="timeline-title">JUNIOR WEB SPECIALIST</h3>
+                    <p>Digital Nexus Hub - Created responsive websites with focus on performance optimization and modern design principles. Specialized in animation and interactive elements.</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">2021 - 2022</div>
+                    <h3 class="timeline-title"> FULLSTACK
+                        INTERN</h3>
+                    <p>FutureTech Studios - Learned advanced web development practices and contributed to innovative client projects using modern frameworks and libraries.</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">2024- 2025</div>
+                    <h3 class="timeline-title">COMPUTER SCIENCE DEGREE</h3>
+                   <p><em>Board of Intermediate and Secondary Education, Gilgit, Pakistan</em></p>
+  <p>Completed Intermediate education specializing in Computer Science subjects, with a strong focus on programming and IT-related studies.</p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Testimonials -->
+        <div class="testimonials">
+            <div class="testimonial-card fade-in">
+                <div class="testimonial-text">"Sidra Batool created the most innovative website we've ever had. The 3D interactions and animations are absolutely mind-blowing!"</div>
+                <div class="testimonial-author">Sidra Batool</div>
+                <div class="testimonial-role">Chairperson ,Founder</div>
+            </div>
+            <div class="testimonial-card fade-in">
+                <div class="testimonial-text">"Working with Sidra Batoolwas like stepping into the future. The attention to detail and technical expertise is unmatched."</div>
+                <div class="testimonial-author">Sidra Batool</div>
+                <div class="testimonial-role">COO, Digital Innovations</div>
+            </div>
+            <div class="testimonial-card fade-in">
+                <div class="testimonial-text">"The most talented developer I've worked with.Sidra Batool brings creativity and technical skills that push boundaries."</div>
+                <div class="testimonial-author">Sidra Batool</div>
+                <div class="testimonial-role">Colleague</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <h2 class="section-title fade-in">CONTACT.INIT</h2>
+        <div class="contact-container fade-in">
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>LET'S BUILD THE FUTURE</h3>
+                    <p>Ready to create something extraordinary? I'm always excited to work on innovative projects that push the boundaries of web development.</p>
+                    
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <span>Sidra Batool@gmail.com</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <span>+92 **********</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Codewithsidra</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fab fa-linkedin"></i>
+                        <span>linkedin.com/sidrabatool<span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fab fa-github"></i>
+                        <span>github.com/sidrabatool.com</span>
+                    </div>
+                </div>
+
+
+                
+                <!-- Contact Form -->
+<form class="contact-form" id="contactForm">
+    <div class="form-group">
+        <label for="name">NAME</label>
+        <input type="text" id="name" name="full_name" required>
+    </div>
+    <div class="form-group">
+        <label for="email">EMAIL</label>
+        <input type="email" id="email" name="email_address" required>
+    </div>
+    <div class="form-group">
+        <label for="subject">SUBJECT</label>
+        <input type="text" id="subject" name="subject" required>
+    </div>
+    <div class="form-group">
+        <label for="message">MESSAGE</label>
+        <textarea id="message" name="message" rows="5" required></textarea>
+    </div>
+    <button type="submit" class="submit-btn">
+        <i class="fas fa-paper-plane"></i> TRANSMIT MESSAGE
+    </button>
+</form>
+
+<!-- EmailJS Script -->
+<script src="https://cdn.jsdelivr.net/npm/emailjs-com@2.6.4/dist/email.min.js"></script>
+<script>
+    // Initialize EmailJS with your Public Key
+    (function(){
+        emailjs.init("z5Svhui9Gh8dHhzPC"); // <-- yahan apna EmailJS Public Key daalo
+    })();
+
+    // Handle form submit
+    document.getElementById("contactForm").addEventListener("submit", function(event){
+        event.preventDefault();
+
+        emailjs.sendForm("service_7k9tsvf", "template_npxmegl", this)
+        .then(function() {
+            alert("Message Sent Successfully ✅");
+        }, function(error) {
+            alert("Failed to Send ❌: " + JSON.stringify(error));
+        });
+    });
+</script>
+
+
+
+
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="social-links">
+            <a href="#" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" title="GitHub"><i class="fab fa-github"></i></a>
+            <a href="#" title="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" title="CodePen"><i class="fab fa-codepen"></i></a>
+            <a href="#" title="Stack Overflow"><i class="fab fa-stack-overflow"></i></a>
+        </div>
+        <p class="footer-text">© 2025 <span>COPY RIGHT</span> | DEVELOPED BY SIDRA BATOOL</p>
+    </footer>
+
+    <script>
+        // Loading Screen Animation
+        window.addEventListener('load', function() {
+            const loadingScreen = document.getElementById('loadingScreen');
+            const loadingText = document.querySelector('.loading-text');
+            
+            const messages = ['INITIALIZING...', 'LOADING SYSTEMS...', 'ACCESSING MAINFRAME...', 'WELCOME TO THE MY PORTFOLIO'];
+            let messageIndex = 0;
+            
+            const messageInterval = setInterval(() => {
+                if (messageIndex < messages.length - 1) {
+                    loadingText.textContent = messages[++messageIndex];
+                } else {
+                    clearInterval(messageInterval);
+                    setTimeout(() => {
+                        loadingScreen.style.opacity = '0';
+                        setTimeout(() => {
+                            loadingScreen.style.display = 'none';
+                        }, 500);
+                    }, 500);
+                }
+            }, 800);
+        });
+
+        // Matrix Rain Effect
+        const canvas = document.getElementById('matrixCanvas');
+        const ctx = canvas.getContext('2d');
+
+        canvas.width = window.innerWidth;
+        canvas.height = window.innerHeight;
+
+        const matrix = "ABCDEFGHIJKLMNOPQRSTUVWXYZ123456789@#$%^&*()*&^%+-/~{[|`]}";
+        const matrixChars = matrix.split("");
+
+        const fontSize = 10;
+        const columns = canvas.width / fontSize;
+
+        const drops = [];
+        for(let x = 0; x < columns; x++) {
+            drops[x] = 1;
+        }
+
+        function drawMatrix() {
+            ctx.fillStyle = 'rgba(13, 13, 13, 0.04)';
+            ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+            ctx.fillStyle = '#00ff41';
+            ctx.font = fontSize + 'px monospace';
+
+            for(let i = 0; i < drops.length; i++) {
+                const text = matrixChars[Math.floor(Math.random() * matrixChars.length)];
+                ctx.fillText(text, i * fontSize, drops[i] * fontSize);
+
+                if(drops[i] * fontSize > canvas.height && Math.random() > 0.975) {
+                    drops[i] = 0;
+                }
+                drops[i]++;
+            }
+        }
+
+        setInterval(drawMatrix, 35);
+
+        // Resize canvas
+        window.addEventListener('resize', function() {
+            canvas.width = window.innerWidth;
+            canvas.height = window.innerHeight;
+        });
+
+        // Cursor Trail Effect
+        const cursorTrails = [];
+        let mouseX = 0, mouseY = 0;
+
+        document.addEventListener('mousemove', function(e) {
+            mouseX = e.clientX;
+            mouseY = e.clientY;
+
+            const trail = document.createElement('div');
+            trail.className = 'cursor-trail';
+            trail.style.left = mouseX + 'px';
+            trail.style.top = mouseY + 'px';
+            document.body.appendChild(trail);
+
+            setTimeout(() => {
+                trail.style.opacity = '0';
+                trail.style.transform = 'scale(0)';
+                setTimeout(() => trail.remove(), 300);
+            }, 100);
+        });
+
+        // Smooth scrolling with easing
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Scroll to top function
+        function scrollToTop() {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        }
+
+        // Enhanced scroll indicator
+        window.addEventListener('scroll', () => {
+            const scrolled = (window.scrollY / (document.documentElement.scrollHeight - window.innerHeight)) * 100;
+            document.getElementById('scrollIndicator').style.width = scrolled + '%';
+        });
+
+        // Advanced intersection observer for animations
+        const observerOptions = {
+            threshold: 0.15,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('show');
+                }
+            });
+        }, observerOptions);
+
+        // Observe all animated elements
+        document.querySelectorAll('.fade-in, .slide-left, .slide-right').forEach(el => {
+            observer.observe(el);
+        });
+
+        // Skill bars animation with counter
+        const skillObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const skillBars = entry.target.querySelectorAll('.skill-progress');
+                    skillBars.forEach((bar, index) => {
+                        const width = bar.dataset.width;
+                        setTimeout(() => {
+                            bar.style.width = width + '%';
+                        }, index * 200);
+                    });
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.skills-container').forEach(el => {
+            skillObserver.observe(el);
+        });
+
+        // Stats counter animation
+        const statsObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const counters = entry.target.querySelectorAll('.stat-number');
+                    counters.forEach(counter => {
+                        const target = parseInt(counter.dataset.target);
+                        let current = 0;
+                        const increment = target / 50;
+                        const timer = setInterval(() => {
+                            current += increment;
+                            if (current >= target) {
+                                counter.textContent = target + '+';
+                                clearInterval(timer);
+                            } else {
+                                counter.textContent = Math.floor(current);
+                            }
+                        }, 50);
+                    });
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.stats-grid').forEach(el => {
+            statsObserver.observe(el);
+        });
+
+        // Enhanced typing animation
+        const tagline = document.getElementById('heroTagline');
+        const phrases = [
+            "I craft immersive digital experiences",
+            "I build the future of web technology",
+            "I create interactive digital worlds",
+            "I design quantum web experiences"
+        ];
+        let phraseIndex = 0;
+        let charIndex = 0;
+        let isDeleting = false;
+
+        function typeEffect() {
+            const currentPhrase = phrases[phraseIndex];
+            
+            if (isDeleting) {
+                tagline.textContent = currentPhrase.substring(0, charIndex - 1);
+                charIndex--;
+            } else {
+                tagline.textContent = currentPhrase.substring(0, charIndex + 1);
+                charIndex++;
+            }
+
+            let typeSpeed = isDeleting ? 50 : 100;
+
+            if (!isDeleting && charIndex === currentPhrase.length) {
+                typeSpeed = 2000;
+                isDeleting = true;
+            } else if (isDeleting && charIndex === 0) {
+                isDeleting = false;
+                phraseIndex = (phraseIndex + 1) % phrases.length;
+                typeSpeed = 500;
+            }
+
+            setTimeout(typeEffect, typeSpeed);
+        }
+
+        setTimeout(typeEffect, 2000);
+
+        // Contact form with advanced feedback
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const submitBtn = this.querySelector('.submit-btn');
+            const originalText = submitBtn.innerHTML;
+            
+            // Animation sequence
+            submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> TRANSMITTING...';
+            submitBtn.disabled = true;
+            
+            setTimeout(() => {
+                submitBtn.innerHTML = '<i class="fas fa-satellite-dish fa-spin"></i> PROCESSING...';
+            }, 1000);
+            
+            setTimeout(() => {
+                submitBtn.innerHTML = '<i class="fas fa-check-circle"></i> MESSAGE TRANSMITTED!';
+                submitBtn.style.background = 'linear-gradient(135deg, #00ff41, #39ff14)';
+                
+                // Reset form
+                this.reset();
+                
+                setTimeout(() => {
+                    submitBtn.innerHTML = originalText;
+                    submitBtn.disabled = false;
+                    submitBtn.style.background = 'linear-gradient(135deg, #00ff41, #39ff14, #00d4aa)';
+                }, 3000);
+            }, 2500);
+        });
+
+        // Enhanced navbar effects
+        window.addEventListener('scroll', () => {
+            const navbar = document.getElementById('navbar');
+            if (window.scrollY > 100) {
+                navbar.style.background = 'rgba(13, 13, 13, 0.95)';
+                navbar.style.borderColor = 'var(--neon-green)';
+                navbar.style.boxShadow = '0 8px 32px rgba(0, 255, 65, 0.3)';
+            } else {
+                navbar.style.background = 'rgba(13, 13, 13, 0.9)';
+                navbar.style.borderColor = 'rgba(0, 255, 65, 0.3)';
+                navbar.style.boxShadow = '0 8px 32px rgba(0, 255, 65, 0.1)';
+            }
+        });
+
+        // Particle system
+        class Particle {
+            constructor() {
+                this.x = Math.random() * window.innerWidth;
+                this.y = Math.random() * window.innerHeight;
+                this.vx = (Math.random() - 0.5) * 2;
+                this.vy = (Math.random() - 0.5) * 2;
+                this.life = Math.random() * 100 + 50;
+                this.maxLife = this.life;
+            }
+
+            update() {
+                this.x += this.vx;
+                this.y += this.vy;
+                this.life--;
+
+                if (this.x < 0 || this.x > window.innerWidth) this.vx *= -1;
+                if (this.y < 0 || this.y > window.innerHeight) this.vy *= -1;
+            }
+
+            draw(ctx) {
+                ctx.save();
+                ctx.globalAlpha = this.life / this.maxLife;
+                ctx.fillStyle = '#00ff41';
+                ctx.shadowBlur = 10;
+                ctx.shadowColor = '#00ff41';
+                ctx.beginPath();
+                ctx.arc(this.x, this.y, 2, 0, Math.PI * 2);
+                ctx.fill();
+                ctx.restore();
+            }
+        }
+
+        // 3D tilt effect for project cards
+        document.querySelectorAll('.project-card').forEach(card => {
+            card.addEventListener('mousemove', function(e) {
+                const rect = this.getBoundingClientRect();
+                const x = e.clientX - rect.left;
+                const y = e.clientY - rect.top;
+                
+                const centerX = rect.width / 2;
+                const centerY = rect.height / 2;
+                
+                const rotateX = (y - centerY) / 10;
+                const rotateY = (centerX - x) / 10;
+                
+                this.style.transform = `translateY(-20px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) scale(1.02)`;
+            });
+            
+            card.addEventListener('mouseleave', function() {
+                this.style.transform = 'translateY(0) rotateX(0deg) rotateY(0deg) scale(1)';
+            });
+        });
+
+        // Service cards floating animation
+        document.querySelectorAll('.service-card').forEach((card, index) => {
+            card.style.animationDelay = (index * 0.2) + 's';
+            card.addEventListener('mouseenter', function() {
+                this.style.animation = 'none';
+            });
+            card.addEventListener('mouseleave', function() {
+                this.style.animation = '';
+            });
+        });
+
+        // Console easter egg
+        console.log('%c🚀 QUANTUM PORTFOLIO SYSTEM ACTIVATED', 
+            'color: #00ff41; font-size: 24px; font-weight: bold; text-shadow: 0 0 10px #00ff41;');
+        console.log('%c⚡ System Status: OPERATIONAL', 
+            'color: #39ff14; font-size: 16px; font-weight: bold;');
+        console.log('%c🔥 Want to see the source code? Check out my GitHub!', 
+            'color: #00d4aa; font-size: 14px;');
+
+        // Keyboard shortcuts
+        document.addEventListener('keydown', function(e) {
+            if (e.ctrlKey && e.key === 'k') {
+                e.preventDefault();
+                document.querySelector('#contact').scrollIntoView({ behavior: 'smooth' });
+            }
+            if (e.key === 'Escape') {
+                scrollToTop();
+            }
+        });
+
+        // Advanced parallax scrolling
+        window.addEventListener('scroll', () => {
+            const scrolled = window.pageYOffset;
+            const rate = scrolled * -0.5;
+            
+            document.querySelector('.hero').style.transform = `translateY(${rate}px)`;
+            
+            // Parallax for section backgrounds
+            document.querySelectorAll('.section').forEach((section, index) => {
+                const rate = (scrolled - section.offsetTop) * 0.1;
+                section.style.backgroundPosition = `center ${rate}px`;
+            });
+        });
+
+        // Dynamic navbar highlighting
+        const sections = document.querySelectorAll('section[id]');
+        const navLinks = document.querySelectorAll('.nav-links a');
+
+        window.addEventListener('scroll', () => {
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop - 100;
+                const sectionHeight = section.clientHeight;
+                if (window.scrollY >= sectionTop && window.scrollY < sectionTop + sectionHeight) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href') === '#' + current) {
+                    link.classList.add('active');
+                }
+            });
+        });
+
+        // Add active state styles
+        const style = document.createElement('style');
+        style.textContent = `
+            .nav-links a.active {
+                background: var(--gradient-cyber);
+                color: var(--primary-dark);
+                transform: scale(1.1);
+            }
+        `;
+        document.head.appendChild(style);
+    </script>
+</body>
+</html>
